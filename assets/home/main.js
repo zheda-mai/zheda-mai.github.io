@@ -53,6 +53,20 @@ window.addEventListener('scroll', markSection, {passive:true});
 window.addEventListener('resize', markSection);
 window.addEventListener('load', markSection);
 
+const recentNews = $('#recent-news');
+const newsToggle = $('#news-toggle');
+const newsLabel = newsToggle.querySelector('span');
+const expandLabel = 'Show all ' + recentNews.querySelectorAll('li').length + ' updates';
+newsLabel.textContent = expandLabel;
+newsToggle.hidden = false;
+newsToggle.addEventListener('click', () => {
+  const expanded = recentNews.classList.toggle('expanded');
+  newsToggle.setAttribute('aria-expanded', String(expanded));
+  newsLabel.textContent = expanded ? 'Show fewer' : expandLabel;
+  recentNews.tabIndex = expanded ? -1 : 0;
+  recentNews.scrollTop = 0;
+});
+
 // The overview and the publication filters share the same theme names.
 const topics = {};
 for (const direction of $$('.direction')) {
