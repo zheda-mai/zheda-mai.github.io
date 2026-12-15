@@ -37,9 +37,6 @@ document.addEventListener('keydown', event => {
     menu.focus();
   } else if (event.target === $('#query')) {
     closeSearch();
-  } else if (event.target.closest('.overview')) {
-    const button = $('.direction[aria-expanded="true"]');
-    if (button) { button.click(); button.focus(); }
   }
 });
 const sections = $$('main section');
@@ -56,34 +53,38 @@ window.addEventListener('scroll', markSection, {passive:true});
 window.addEventListener('resize', markSection);
 window.addEventListener('load', markSection);
 
-const directions = $$('.direction');
-for (const button of directions) {
-  button.onclick = () => {
-    const wasOpen = button.getAttribute('aria-expanded') === 'true';
-    const startTop = button.getBoundingClientRect().top;
-    for (const item of directions) {
-      const open = item === button && !wasOpen;
-      item.setAttribute('aria-expanded', String(open));
-      $('#' + item.getAttribute('aria-controls')).hidden = !open;
-    }
-    // On narrow screens the open answer sits directly below its question.
-    const shift = button.getBoundingClientRect().top - startTop;
-    if (shift) window.scrollBy({ top:shift,behavior:'instant' });
-    if (!wasOpen) {
-      const panel = $('#' + button.getAttribute('aria-controls'));
-      if (panel.getBoundingClientRect().bottom > innerHeight - 16) {
-        button.scrollIntoView({block:'start'});
-      }
-    }
-  };
-}
+// The overview and the publication filters share the same theme names.
+const topics = {};
+for (const direction of $$('.direction')) {
+  const topic = direction.dataset.topic;
+  const name = direction.querySelector('h3').textContent;
+  topics[topic] = name;
 
-const topics = {
-  diagnosis:'Diagnostic Evaluation',
-  learning:'Efficient & Continual Learning',
-  reasoning:'Reasoning & Generalization',
-  other:'Other Research'
-};
+  const references = direction.querySelector('.references');
+  const ids = references.dataset.papers.split(/\s+/);
+  for (const id of ids) {
+    const paper = papers.find(p => p.id === id && p.topic === topic);
+    if (!paper?.paper) continue;
+    const label = paper.venue === 'Preprint' && paper.paper.includes('arxiv.org/') ? 'arXiv' : paper.venue;
+    const year = String(paper.year).slice(-2);
+    const shortName = paper.shortName ? paper.shortName + ' · ' : '';
+    const ref = document.createElement('a');
+    ref.href = paper.paper;
+    ref.target = '_blank';
+    ref.rel = 'noopener';
+    ref.textContent = '[' + shortName + label + ' ’' + year + ']';
+    ref.title = paper.title;
+    ref.setAttribute('aria-label', paper.title + ', ' + label + ' ' + paper.year);
+    references.append(ref);
+  }
+
+  const filter = document.createElement('button');
+  filter.dataset.filter = topic;
+  filter.textContent = 'All ' + papers.filter(p => p.topic === topic).length + ' papers';
+  filter.setAttribute('aria-label', 'Show all papers on ' + name);
+  references.append(filter);
+}
+topics.other = 'Other Research';
 const state = {scope:'selected',topic:null,group:'topic',query:''};
 const results = $('#results');
 const searchBox = $('#search-box');

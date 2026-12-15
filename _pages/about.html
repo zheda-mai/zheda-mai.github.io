@@ -20,10 +20,10 @@ author_profile: false
   <meta property="og:image" content="{{ site.url }}/assets/home/zheda-mai.png">
   <link rel="icon" href="/assets/home/monogram.svg" type="image/svg+xml">
   <link rel="preload" as="font" type="font/woff2" href="/assets/home/inter.woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home/style.css">
+  <link rel="stylesheet" href="/assets/home/style.css?v={{ site.time | date: '%s' }}">
   <script>try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark" } catch {}</script>
-  <script defer src="/assets/home/papers.js"></script>
-  <script defer src="/assets/home/main.js"></script>
+  <script defer src="/assets/home/papers.js?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="/assets/home/main.js?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
@@ -64,7 +64,7 @@ author_profile: false
     <div class="intro">
       <h1 id="name">Zheda Mai</h1>
       <p>I’m a Ph.D. student in Computer Science and Engineering at <a href="https://cse.osu.edu/">The Ohio State University</a>, advised by <a href="https://sites.google.com/view/wei-lun-harry-chao">Prof. Wei-Lun Chao</a>.</p>
-      <p>My research bridges <strong>computer vision, machine learning, and robotics</strong>. I study how agents can learn from experience, retain what they learn, and use it to solve unfamiliar tasks.</p>
+      <p>I work at the intersection of <strong>computer vision, machine learning, and robotics</strong>. My goal is to build agents that direct their own learning, deciding what and when to learn as they interact with the world.</p>
       <p class="market"><svg class="icon" aria-hidden="true"><use href="#briefcase"/></svg>I’m currently seeking postdoctoral and faculty positions.</p>
       <div class="contacts" aria-label="Contact and academic profiles">
         <a href="mailto:mai.145@osu.edu" title="mai.145@osu.edu"><svg class="icon" aria-hidden="true"><use href="#email"/></svg>Email</a>
@@ -81,39 +81,30 @@ author_profile: false
       <h2 id="research-title">Research Overview</h2>
       <a class="statement" href="/files/Zheda_Mai_Research_Statement.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Research Statement</a>
     </div>
-    <div class="overview">
-      <svg class="thread" viewBox="0 0 1000 138" aria-hidden="true">
-        <path d="M259 76 C304 46 354 46 402 76 M598 76 C645 46 692 46 741 76" stroke-dasharray="4 5"/>
-        <path d="m391 76 11 0-5-10m333 10 11 0-5-10"/>
-      </svg>
-      <button class="direction diagnosis" aria-expanded="false" aria-controls="diagnosis-panel" data-topic="diagnosis">
-        <img src="/assets/home/diagnosis.svg" width="300" height="178" alt="">
-        <span class="direction-name">Diagnostic Evaluation <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></span>
-        <span class="question">What do models know, and why do they fail?</span>
-      </button>
-      <div class="panel diagnosis" id="diagnosis-panel" hidden>
-        <p>Has a model really forgotten a class if its accuracy drops? We found that a model can get better at representing a class even as it gets worse at recognizing it. Often, recalibrating its predictions recovers much of the lost accuracy. With <a href="https://zheda-mai.github.io/AVA-Bench/" target="_blank" rel="noopener">AVA-Bench</a>, we test individual visual skills to pinpoint where a model struggles.</p>
-        <button data-filter="diagnosis">View related papers</button>
-      </div>
-      <button class="direction learning" aria-expanded="false" aria-controls="learning-panel" data-topic="learning">
-        <img src="/assets/home/learning.svg" width="300" height="178" alt="">
-        <span class="direction-name">Efficient &amp; Continual Learning <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></span>
-        <span class="question">How can agents learn new skills without forgetting old ones?</span>
-      </button>
-      <div class="panel learning" id="learning-panel" hidden>
-        <p>Teaching a robot each task in every room would take countless demonstrations. With <a href="https://arxiv.org/abs/2612.10306" target="_blank" rel="noopener">CoSTA</a>, a robot learns about tasks and scenes separately, then combines that knowledge to perform a familiar task in a different setting.</p>
-        <button data-filter="learning">View related papers</button>
-      </div>
-      <button class="direction reasoning" aria-expanded="false" aria-controls="reasoning-panel" data-topic="reasoning">
-        <img src="/assets/home/reasoning.svg" width="300" height="178" alt="">
-        <span class="direction-name">Reasoning &amp; Generalization <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></span>
-        <span class="question">How can agents solve tasks they’ve never been taught?</span>
-      </button>
-      <div class="panel reasoning" id="reasoning-panel" hidden>
-        <p>When should a reasoning model step in to help a robot? Across more than 470,000 trials, we found that intervening too often can interrupt successful actions. <a href="https://arxiv.org/abs/2611.34778" target="_blank" rel="noopener">X-Harness</a> coordinates models according to their strengths, while <a href="https://arxiv.org/abs/2611.38435" target="_blank" rel="noopener">ReflexMem</a> helps robots recall and verify past observations.</p>
-        <button data-filter="reasoning">View related papers</button>
-      </div>
+    <div class="research-intro">
+      <p><strong>My research investigates how intelligent systems can continually learn from experience and generalize to unfamiliar situations in a changing world.</strong></p>
+      <p>I view <strong>learning and reasoning</strong> as complementary. Learning expands what an agent can do. Reasoning helps it combine existing skills to solve new problems and recognize when it needs to learn something new.</p>
     </div>
+    <ul class="overview">
+      <li class="direction diagnosis" data-topic="diagnosis">
+        <img src="/assets/home/diagnosis.svg" width="300" height="178" alt="">
+        <h3>Understanding Model Capabilities</h3>
+        <p>I develop diagnostic evaluations to uncover what models know, how they use that knowledge, and why they sometimes fail to apply it.</p>
+        <div class="references" data-papers="camera-trap ava-bench calibrated"></div>
+      </li>
+      <li class="direction learning" data-topic="learning">
+        <img src="/assets/home/learning.svg" width="300" height="178" alt="">
+        <h3>Efficient &amp; Continual Learning</h3>
+        <p>I study how agents can acquire new skills, retain what they’ve learned, and transfer knowledge across tasks and environments with limited supervision and computation.</p>
+        <div class="references" data-papers="scene-transfer semi-supervised peft shapley"></div>
+      </li>
+      <li class="direction reasoning" data-topic="reasoning">
+        <img src="/assets/home/reasoning.svg" width="300" height="178" alt="">
+        <h3>Reasoning for Generalization</h3>
+        <p>I investigate how agents can draw on memory and combine the strengths of different models to solve tasks they’ve never been taught.</p>
+        <div class="references" data-papers="agentic-robotics reflexmem stitching compbench"></div>
+      </li>
+    </ul>
   </section>
 
   <section id="publications" aria-labelledby="publications-title">

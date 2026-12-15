@@ -17,6 +17,7 @@ const papers = [
   },
   {
     "id": "reflexmem",
+    "shortName": "ReflexMem",
     "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
     "authors": "Jike Zhong, Yuxiang Lai, Ke Wang, Ming Li, Qianzhong Chen, Xi Xiao, Ethan Y. Don, Arpita Chowdhury, Shao-Yuan Lo, Konstantinos Psounis, Zheda Mai†",
     "year": 2026,
@@ -31,6 +32,7 @@ const papers = [
   },
   {
     "id": "agentic-robotics",
+    "shortName": "X-Harness",
     "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
     "authors": "Yuxiang Lai, Jike Zhong, Yu-Jhe Li, Lan Wang, Chengzhi Liu, Youbao Tang, Ming Li, Xi Xiao, Wei-Lun Chao, Konstantinos Psounis, Xiaofeng Yang, Liang Zhao, Zheda Mai†, Ruixi Fan",
     "year": 2026,
