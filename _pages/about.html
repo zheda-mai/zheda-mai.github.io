@@ -13,16 +13,16 @@ author_profile: false
   <meta name="description" content="Zheda Mai is a Ph.D. student at The Ohio State University studying how vision models and robots learn from experience and generalize to new tasks. Explore research, publications, and academic experience.">
   <meta name="author" content="Zheda Mai">
   <meta property="og:title" content="Zheda Mai · Computer vision, machine learning, and robotics">
-  <meta property="og:description" content="Research and publications on diagnostic evaluation, continual learning, and reasoning for generalization.">
+  <meta property="og:description" content="Research and publications on diagnostic evaluation, continual learning, and agentic reasoning for generalization and composition.">
   <meta property="og:type" content="website">
   <link rel="canonical" href="{{ site.url }}/">
   <meta property="og:url" content="{{ site.url }}/">
   <meta property="og:image" content="{{ site.url }}/assets/home/zheda-mai.png">
   <link rel="icon" href="/assets/home/monogram.svg" type="image/svg+xml">
-  <link rel="preload" as="font" type="font/woff2" href="/assets/home/inter.woff2" crossorigin>
   <link rel="stylesheet" href="/assets/home/style.css?v={{ site.time | date: '%s' }}">
   <script>try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark" } catch {}</script>
   <script defer src="/assets/home/papers.js?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="/assets/home/institutions.js?v={{ site.time | date: '%s' }}"></script>
   <script defer src="/assets/home/main.js?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body>
@@ -83,28 +83,64 @@ author_profile: false
     </div>
     <div class="research-intro">
       <p><strong>My research investigates how intelligent systems can continually learn from experience and generalize to unfamiliar situations in a changing world.</strong></p>
-      <p>I view <strong>learning and reasoning</strong> as complementary. Learning expands what an agent can do. Reasoning helps it combine existing skills to solve new problems and recognize when it needs to learn something new.</p>
+      <p>I work at the intersection of <strong>computer vision, machine learning, and robotics</strong>. I view <strong>learning and reasoning</strong> as complementary mechanisms for developing general-purpose intelligence. Learning expands what a system can do, while reasoning enables it to solve new problems by flexibly applying and combining existing capabilities. My research connects three themes.</p>
+
+      <ul class="themes">
+        <li class="direction diagnosis">
+          <button data-filter="diagnosis">Understanding Model Capabilities</button> — Developing diagnostic evaluations to uncover what models know, how they use their knowledge, and where their limitations arise.
+          <span class="references" data-papers="camera-trap ava-bench calibrated compbench"></span>
+        </li>
+        <li class="direction learning">
+          <button data-filter="learning">Efficient and Continual Learning</button> — Enabling intelligent systems to efficiently and continually acquire, retain, transfer, and compose knowledge across tasks and environments with limited supervision and computation.
+          <span class="references" data-papers="scene-transfer semi-supervised peft shapley world-action unlearning vqt online-survey scr replay"></span>
+        </li>
+        <li class="direction reasoning">
+          <button data-filter="reasoning">Agentic Reasoning for Generalization and Composition</button> — Designing agent harnesses that enable agents to solve unfamiliar problems by composing complementary capabilities, reasoning over past experiences, and leveraging memory.
+          <span class="references" data-papers="agentic-robotics reflexmem scene-transfer stitching"></span>
+        </li>
+      </ul>
+
+      <p>My long-term goal is to develop <strong>agents that actively direct their own learning</strong>, deciding when to learn, what to learn, and how to improve through interaction with the world.</p>
     </div>
-    <ul class="overview">
-      <li class="direction diagnosis" data-topic="diagnosis">
-        <img src="/assets/home/diagnosis.svg" width="300" height="178" alt="">
-        <h3>Understanding Model Capabilities</h3>
-        <p>I develop diagnostic evaluations to uncover what models know, how they use that knowledge, and why they sometimes fail to apply it.</p>
-        <div class="references" data-papers="camera-trap ava-bench calibrated"></div>
-      </li>
-      <li class="direction learning" data-topic="learning">
-        <img src="/assets/home/learning.svg" width="300" height="178" alt="">
-        <h3>Efficient &amp; Continual Learning</h3>
-        <p>I study how agents can acquire new skills, retain what they’ve learned, and transfer knowledge across tasks and environments with limited supervision and computation.</p>
-        <div class="references" data-papers="scene-transfer semi-supervised peft shapley"></div>
-      </li>
-      <li class="direction reasoning" data-topic="reasoning">
-        <img src="/assets/home/reasoning.svg" width="300" height="178" alt="">
-        <h3>Reasoning for Generalization</h3>
-        <p>I investigate how agents can draw on memory and combine the strengths of different models to solve tasks they’ve never been taught.</p>
-        <div class="references" data-papers="agentic-robotics reflexmem stitching compbench"></div>
-      </li>
-    </ul>
+
+    <figure id="research-cycle" class="research-cycle">
+      <figcaption>How intelligent systems continually learn new capabilities and effectively apply them to unfamiliar tasks</figcaption>
+      <div class="cycle-row">
+        <div class="capabilities">
+          <ul>
+            <li><img src="/assets/home/research/perception.png" alt="">Perception</li>
+            <li><img src="/assets/home/research/book.png" alt="">Learning</li>
+            <li><img src="/assets/home/research/action.png" alt="">Action</li>
+            <li><img src="/assets/home/research/connections.png" alt="">Reasoning</li>
+          </ul>
+          <p>Core capabilities of adaptive intelligent systems</p>
+        </div>
+        <div class="cycle-step diagnosis">
+          <img src="/assets/home/research/diagnosis.png" alt="">
+          <h3>Diagnosing Capability Gaps</h3>
+          <p>Identify which capabilities an intelligent system lacks or struggles to use.</p>
+        </div>
+        <p class="relation diagnosis">
+          <span>Diagnosis identifies what to learn next</span>
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100 A100 100 0 0 1 100 0"/></svg>
+        </p>
+        <div class="cycle-step learning">
+          <img src="/assets/home/research/learning.png" alt="">
+          <h3>Efficient &amp; Continual Learning</h3>
+          <p>Build new capabilities with limited data while retaining existing ones.</p>
+        </div>
+        <p class="relation learning">
+          <span>Learning expands capabilities in the system</span>
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 A100 100 0 0 1 100 100"/></svg>
+        </p>
+        <div class="cycle-step reasoning">
+          <img src="/assets/home/research/reasoning.png" alt="">
+          <h3>Agentic Reasoning for Generalization and Composition</h3>
+          <p>Combine capabilities and draw on memory to solve unfamiliar tasks.</p>
+        </div>
+      </div>
+      <div class="feedback-path"><span>Interaction reveals new capability gaps</span></div>
+    </figure>
   </section>
 
   <section id="news" aria-labelledby="news-title">
@@ -115,47 +151,56 @@ author_profile: false
         <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
       </button>
     </div>
-    <div id="recent-news" role="region" aria-label="Recent updates" tabindex="0">
-      <ul class="news-list">
+    <div id="news-years" role="group" aria-label="News by year" hidden></div>
+    <div id="recent-news" role="region" aria-label="News updates" tabindex="0">
+      <ul class="news-list" id="news-2026" aria-label="2026">
         <li>
-          <time datetime="2026">2026</time>
-          <p>I received the <strong>IEEE BigData Future Faculty Rising Star Award</strong>.</p>
+          <time datetime="2026-12">Dec 2026</time>
+          <p>I received the <strong><a href="https://bigdata-ffh.github.io/2026/">IEEE BigData Future Faculty Rising Star Award</a></strong>.</p>
         </li>
         <li>
           <time datetime="2026-12">Dec 2026</time>
-          <p>We introduced <a href="https://arxiv.org/abs/2612.10306">CoSTA</a> to help robots apply familiar skills in new settings.</p>
+          <p>We introduced <a href="https://arxiv.org/abs/2612.10306">CoSTA</a>, a method that helps robots generalize to task and scene combinations they haven’t seen during training.</p>
+        </li>
+        <li>
+          <time datetime="2026-12">Dec 2026</time>
+          <p>We showed that <a href="https://arxiv.org/abs/2612.02020" title="World Action Models Are Strong Semi-Supervised Imitation Learners">world action models (WAMs)</a> can learn robot tasks from videos even when only a few demonstrations include action labels.</p>
         </li>
         <li>
           <time datetime="2026-11">Nov 2026</time>
-          <p>We shared two preprints on agentic robotics, <a href="https://google-research.github.io/x-as-policies/">X-Harness</a> and <a href="https://arxiv.org/abs/2611.38435">ReflexMem</a>.</p>
+          <p>We introduced <a href="https://arxiv.org/abs/2611.38435">ReflexMem</a>, a memory system that lets robots verify the outcomes of their actions and use that history to plan their next steps.</p>
         </li>
         <li>
           <time datetime="2026-11">Nov 2026</time>
-          <p>I wrapped up my internship at <strong>Amazon Fauna Robotics</strong> on human–robot teaching.</p>
+          <p>Our <a href="https://google-research.github.io/x-as-policies/">X-Harness</a> study explores harness design for agentic robotics, asking when a vision-language model should step in and when a robot should act on its own.</p>
         </li>
         <li>
           <time datetime="2026-10">Oct 2026</time>
           <p>We shared our <strong>NeurIPS</strong> paper on <a href="https://arxiv.org/abs/2610.08825">community-driven data for autonomous driving</a>.</p>
         </li>
         <li>
+          <time datetime="2026-09">Sep 2026</time>
+          <p>I’m co-organizing the <a href="https://hour-workshop.github.io/wacv2027/">Human-Centric Open-World Understanding and Reasoning</a> (HOUR) workshop at <strong>WACV 2027</strong>.</p>
+        </li>
+        <li>
           <time datetime="2026-08">Aug 2026</time>
-          <p><strong>TMLR</strong> accepted <a href="https://arxiv.org/abs/2510.07513">MLLM4TS</a>, our work on using multimodal models to analyze time series.</p>
+          <p><strong>TMLR</strong> accepted our paper on <a href="https://arxiv.org/abs/2510.07513">MLLM4TS</a>, which uses multimodal language models to analyze time series.</p>
         </li>
         <li>
           <time datetime="2026-06">Jun 2026</time>
-          <p><strong>ECCV</strong> accepted our study of <a href="https://jeonso0907.github.io/stream-trap/">how well models recognize wildlife over time</a>.</p>
+          <p><strong>ECCV</strong> accepted our study of <a href="https://jeonso0907.github.io/stream-trap/">how reliably models identify wildlife species in camera-trap images over time</a>.</p>
         </li>
         <li>
           <time datetime="2026-05">May 2026</time>
-          <p>I joined <strong>Amazon Fauna Robotics</strong> to work on vision-language-action models and human–robot interaction.</p>
+          <p>I joined <a href="https://faunarobotics.com/news/fauna-robotics-joins-amazon">Amazon Fauna Robotics</a> as a research intern working on vision-language-action models and human–robot interaction.</p>
         </li>
         <li>
           <time datetime="2026-04">Apr 2026</time>
-          <p><strong>NAIRR</strong> awarded our project 20,000 GPU hours to study <a href="https://nairrpilot.org/projects/awarded?_requestNumber=NAIRR260063">continual learning in vision-language-action models</a>.</p>
+          <p><strong>NAIRR</strong> awarded our project <strong>20,000 GPU hours</strong> to study <a href="https://nairrpilot.org/projects/awarded?_requestNumber=NAIRR260063">continual robot learning with vision-language-action models</a>.</p>
         </li>
         <li>
           <time datetime="2026-04">Apr 2026</time>
-          <p>I received the <a href="https://cse.osu.edu/news/2026/04/celebrating-excellence-30th-annual-cse-awards-banquet-wrap">Graduate Student Research Award</a> from Ohio State’s CSE department.</p>
+          <p>I received the <a href="https://cse.osu.edu/news/2026/04/celebrating-excellence-30th-annual-cse-awards-banquet-wrap">Graduate Student Research Award</a> from Ohio State’s Department of Computer Science and Engineering.</p>
         </li>
         <li>
           <time datetime="2026-03">Mar 2026</time>
@@ -163,67 +208,143 @@ author_profile: false
         </li>
         <li>
           <time datetime="2026-02">Feb 2026</time>
-          <p>We released our <a href="https://github.com/OSU-MLB/awesome-continual-learning-robotics-embodied-ai">survey of continual learning for robotics</a> and a collection of related papers.</p>
+          <p>We released our <a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.176972367.76460794">survey of continual learning for robotics</a> and a <a href="https://github.com/OSU-MLB/awesome-continual-learning-robotics-embodied-ai">collection of related papers</a>.</p>
         </li>
         <li>
           <time datetime="2026-01">Jan 2026</time>
           <p><strong>ICLR</strong> accepted our paper on <a href="https://arxiv.org/abs/2511.07970">continual unlearning in text-to-image diffusion models</a>.</p>
         </li>
       </ul>
-    </div>
-    <details class="news-archive">
-      <summary>
-        <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
-        Earlier highlights <span>2020–2025</span>
-      </summary>
-      <ul class="news-list">
+      <ul class="news-list" id="news-2025" aria-label="2025">
         <li>
-          <time datetime="2025">2025</time>
-          <p>Our <a href="https://zheda-mai.github.io/PEFT_Vision_CVPR25/">fine-tuning study</a> was a <strong>CVPR Highlight</strong>. NeurIPS accepted our work on <a href="https://arxiv.org/abs/2503.09707">semi-supervised learning</a> and <a href="https://imageomics.org/bioclip-2/">BioCLIP 2</a>.</p>
+          <time datetime="2025-09">Sep 2025</time>
+          <p><strong>NeurIPS</strong> accepted our papers on <a href="https://arxiv.org/abs/2503.09707">semi-supervised learning with foundation models</a> and <a href="https://imageomics.org/bioclip-2/">BioCLIP 2</a>.</p>
         </li>
         <li>
-          <time datetime="2024">2024</time>
-          <p>I interned at <strong>Bosch Research</strong>. NeurIPS accepted <a href="https://arxiv.org/abs/2409.16223">Fine-Tuning is Fine, if Calibrated</a> and <a href="https://compbench.github.io/">MLLM-CompBench</a>.</p>
+          <time datetime="2025-05">May 2025</time>
+          <p>I joined <strong>Amazon Lab126</strong> as a research intern to study how to combine vision models for efficient multimodal learning.</p>
         </li>
         <li>
-          <time datetime="2023">2023</time>
-          <p>I received the <strong>NeurIPS Outstanding Reviewer Award</strong> and coauthored <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/5d087955ee13fe9a7402eedec879b9c3-Abstract-Conference.html">Holistic Transfer</a>.</p>
+          <time datetime="2025-02">Feb 2025</time>
+          <p><strong>CVPR</strong> accepted our <a href="https://zheda-mai.github.io/PEFT_Vision_CVPR25/">study of parameter-efficient fine-tuning</a>, later selected as a <strong>Highlight</strong>, along with <a href="https://arxiv.org/abs/2501.09333">Prompt-CAM</a> and <a href="https://arxiv.org/abs/2501.11309">Finer-CAM</a>.</p>
+        </li>
+        <li>
+          <time datetime="2025-02">Feb 2025</time>
+          <p>The Efficient Large Vision Models workshop at <strong>CVPR</strong> accepted our paper on <a href="https://openaccess.thecvf.com/content/CVPR2025W/eLVM/html/Xie_Efficiently_Mitigating_Video_Content_Misalignment_on_Large_Vision_Model_with_CVPRW_2025_paper.html">video content alignment</a>.</p>
+        </li>
+        <li>
+          <time datetime="2025-01">Jan 2025</time>
+          <p><strong>NAACL</strong> accepted our work on <a href="https://aclanthology.org/2025.naacl-long.125/">dynamic cache allocation for multimodal models</a>.</p>
+        </li>
+      </ul>
+      <ul class="news-list" id="news-2024" aria-label="2024">
+        <li>
+          <time datetime="2024-12">Dec 2024</time>
+          <p><strong>ICASSP 2025</strong> accepted our paper on <a href="https://ieeexplore.ieee.org/document/10889219/">discovering causal relationships in time series</a>.</p>
+        </li>
+        <li>
+          <time datetime="2024-09">Sep 2024</time>
+          <p><strong>NeurIPS</strong> accepted <a href="https://arxiv.org/abs/2409.16223">Fine-Tuning is Fine, if Calibrated</a> and <a href="https://compbench.github.io/">MLLM-CompBench</a>.</p>
+        </li>
+        <li>
+          <time datetime="2024-05">May 2024</time>
+          <p>I joined <strong>Bosch Research</strong> as a research intern to study time series with multimodal language models.</p>
+        </li>
+      </ul>
+      <ul class="news-list" id="news-2023" aria-label="2023">
+        <li>
+          <time datetime="2023-10">Oct 2023</time>
+          <p>I received the <strong>NeurIPS Outstanding Reviewer Award</strong>.</p>
+        </li>
+        <li>
+          <time datetime="2023-10">Oct 2023</time>
+          <p><strong>NeurIPS</strong> accepted <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/5d087955ee13fe9a7402eedec879b9c3-Abstract-Conference.html">Holistic Transfer</a>, our work on preserving model capabilities during fine-tuning.</p>
+        </li>
+        <li>
+          <time datetime="2023-10">Oct 2023</time>
+          <p>The <strong>NeurIPS</strong> ICBINB workshop accepted our paper on <a href="https://arxiv.org/abs/2305.05803">using Segment Anything for weakly supervised segmentation</a>.</p>
+        </li>
+        <li>
+          <time datetime="2023-02">Feb 2023</time>
+          <p><strong>CVPR</strong> accepted <a href="https://arxiv.org/abs/2212.03220">Visual Query Tuning</a>, our method for transferring knowledge from intermediate layers of vision transformers.</p>
+        </li>
+      </ul>
+      <ul class="news-list" id="news-2022" aria-label="2022">
+        <li>
+          <time datetime="2022-10">Oct 2022</time>
+          <p><strong>Information Processing &amp; Management</strong> accepted our study of <a href="https://arxiv.org/abs/2201.06224">bias in conversational recommendation</a>.</p>
+        </li>
+        <li>
+          <time datetime="2022-09">Sep 2022</time>
+          <p>The <strong>ECCV</strong> Learning from Limited and Imperfect Data workshop accepted <a href="https://arxiv.org/abs/2203.07239">TransCAM</a>.</p>
+        </li>
+        <li>
+          <time datetime="2022-04">Apr 2022</time>
+          <p><strong>SIGIR</strong> accepted our paper on <a href="https://rbouadjenek.github.io/assets/pdf/sp1992-gao.pdf">diversifying recommendations while preserving relevance</a>.</p>
+        </li>
+        <li>
+          <time datetime="2022-01">Jan 2022</time>
+          <p><strong>The Web Conference</strong> accepted our work on <a href="https://ssanner.github.io/papers/www22_dcevae.pdf">using clarification questions to improve recommendations</a>.</p>
         </li>
         <li>
           <time datetime="2022">2022</time>
-          <p>I started my Ph.D. at <strong>Ohio State</strong>. Our work on recommender systems appeared at <a href="https://rbouadjenek.github.io/assets/pdf/sp1992-gao.pdf">SIGIR</a> and <a href="https://ssanner.github.io/papers/www22_dcevae.pdf">The Web Conference</a>.</p>
+          <p>I began my Ph.D. in Computer Science and Engineering at <a href="https://cse.osu.edu/">The Ohio State University</a>.</p>
+        </li>
+      </ul>
+      <ul class="news-list" id="news-2021" aria-label="2021">
+        <li>
+          <time datetime="2021-11">Nov 2021</time>
+          <p><strong>Artificial Intelligence</strong> accepted our review of the <a href="https://arxiv.org/abs/2009.09929">CVPR 2020 continual learning competition</a>.</p>
+        </li>
+        <li>
+          <time datetime="2021-10">Oct 2021</time>
+          <p><strong>Neurocomputing</strong> accepted our <a href="https://arxiv.org/abs/2101.10423">survey of online continual learning</a> in image classification.</p>
+        </li>
+        <li>
+          <time datetime="2021-04">Apr 2021</time>
+          <p>The <strong>CVPR</strong> CLVision workshop accepted <a href="https://arxiv.org/abs/2103.13885">Supervised Contrastive Replay</a>.</p>
         </li>
         <li>
           <time datetime="2021">2021</time>
-          <p>I completed my M.A.Sc. at the <strong>University of Toronto</strong>. <em>Neurocomputing</em> accepted our <a href="https://arxiv.org/abs/2101.10423">survey of online continual learning</a>.</p>
-        </li>
-        <li>
-          <time datetime="2020">2020</time>
-          <p>I won <strong>first place</strong> in the CVPR CLVision Challenge with <a href="https://arxiv.org/abs/2007.05683">Batch-level Experience Replay with Review</a>.</p>
+          <p>I completed my M.A.Sc. at the <a href="https://www.utoronto.ca/">University of Toronto</a>.</p>
         </li>
       </ul>
-    </details>
+      <ul class="news-list" id="news-2020" aria-label="2020">
+        <li>
+          <time datetime="2020-12">Dec 2020</time>
+          <p><strong>AAAI 2021</strong> accepted our paper on <a href="https://ojs.aaai.org/index.php/AAAI/article/view/17159">online continual learning with adversarial Shapley values</a>.</p>
+        </li>
+        <li>
+          <time datetime="2020-11">Nov 2020</time>
+          <p>An <strong>ICDM</strong> workshop accepted our paper on <a href="https://arxiv.org/abs/2010.12803">attentive autoencoders for learning user preferences</a>.</p>
+        </li>
+        <li>
+          <time datetime="2020-06">Jun 2020</time>
+          <p>I won <strong>first place</strong> in the <a href="https://sites.google.com/view/clvision2020/challenge/challenge-winners">CVPR CLVision Challenge</a> with <a href="https://arxiv.org/abs/2007.05683">Batch-level Experience Replay with Review</a>.</p>
+        </li>
+      </ul>
+    </div>
   </section>
 
   <section id="publications" aria-labelledby="publications-title">
     <div class="section-head">
-      <h2 id="publications-title" tabindex="-1">Publications</h2>
+      <div class="pub-heading"><h2 id="publications-title" tabindex="-1">Publications</h2>
+        <span>* Co-first author &nbsp;·&nbsp; † Project lead</span>
+      </div>
       <div class="pub-controls">
         <div class="scope" role="group" aria-label="Publication selection">
           <button data-scope="selected" aria-pressed="true">Selected</button>
-          <button data-scope="all" aria-pressed="false">All<span id="total"></span></button>
+          <button data-scope="all" aria-pressed="false">All papers</button>
         </div>
-        <label class="select-wrap">
-          <select id="group" aria-label="Group publications">
-            <option value="topic">By topic</option>
-            <option value="year">By year</option>
-            <option value="venue">By venue</option>
-          </select>
-          <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
-        </label>
         <button id="search-toggle" class="icon-button" aria-label="Search all publications" aria-expanded="false" aria-controls="search-box" title="Search all publications"><svg class="icon" aria-hidden="true"><use href="#search"/></svg></button>
       </div>
     </div>
+    <div class="pub-modes" role="group" aria-label="Browse publications">
+      <button data-mode="topic" aria-pressed="true">By topic</button>
+      <button data-mode="year" aria-pressed="false">By year</button>
+      <button data-mode="venue" aria-pressed="false">By venue</button>
+    </div>
+    <div id="pub-filters" role="group" aria-label="Filter publications"></div>
     <div id="search-box" hidden>
       <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
       <input aria-label="Search publications" type="search" id="query" placeholder="Search titles, authors, years, or venues" autocomplete="off">
@@ -233,7 +354,7 @@ author_profile: false
     <div id="results-status" class="sr-only" role="status"></div>
     <div id="results"></div>
     <noscript>For the complete publication list, <a href="/files/Zheda_Mai_CV.pdf">open my CV</a>.</noscript>
-    <div class="pub-bottom"><p>* Co-first author &nbsp;·&nbsp; † Project lead</p><button id="show-all">View all publications</button></div>
+    <div class="pub-bottom"><button id="show-all">View all publications</button></div>
   </section>
 
   <section id="experience" aria-labelledby="experience-title">
@@ -253,7 +374,7 @@ author_profile: false
       </div>
       <h3>Honors &amp; funding</h3>
       <div class="honors">
-        <article><h4>IEEE BigData Future Faculty Rising Star Award</h4><span>2026</span></article>
+        <article><h4><a href="https://bigdata-ffh.github.io/2026/">IEEE BigData Future Faculty Rising Star Award</a></h4><span>2026</span></article>
         <article><h4><a href="https://cse.osu.edu/news/2026/04/celebrating-excellence-30th-annual-cse-awards-banquet-wrap">OSU Graduate Student Research Award</a></h4><span>2026</span></article>
         <article><h4><a href="https://nairrpilot.org/projects/awarded?_requestNumber=NAIRR260063">NAIRR research allocation</a></h4><span>2026 – 2027</span><p>Project lead, 20,000 GPU hours for continual learning in vision-language-action models</p></article>
         <article><h4>NeurIPS Outstanding Reviewer Award</h4><span>2023</span></article>
@@ -266,7 +387,7 @@ author_profile: false
     <div class="record">
       <h3>Workshop chair</h3>
       <div>
-        <article><h4>Human-Centric Open-World Understanding and Reasoning</h4><span>WACV 2026</span></article>
+        <article><h4><a href="https://hour-workshop.github.io/wacv2027/">Human-Centric Open-World Understanding and Reasoning</a></h4><span>WACV 2027</span></article>
         <article><h4>Imageomics</h4><span>NeurIPS 2025</span></article>
       </div>
       <h3>Reviewing</h3>
@@ -292,19 +413,15 @@ author_profile: false
     </div>
   </section>
 </main>
-<footer class="wrap">
-  <span>© {{ site.time | date: "%Y" }} Zheda Mai</span>
-  <a href="mailto:mai.145@osu.edu">mai.145@osu.edu</a>
-  <a href="/news/">News archive</a>
-  <a href="/talks/">Presentations</a>
-  <a href="/notes/">Learning notes</a>
-  <a href="#about">Back to top</a>
-</footer>
+<footer class="wrap"><span>© 2026 Zheda Mai</span><a href="mailto:mai.145@osu.edu">mai.145@osu.edu</a><a href="#about">Back to top</a></footer>
+<dialog id="figure-dialog" aria-labelledby="figure-title">
+  <div class="dialog-head"><h2 id="figure-title"></h2><button class="icon-button" aria-label="Close figure"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
+  <img alt="">
+</dialog>
 <dialog id="cite-dialog" aria-labelledby="cite-title">
   <div class="dialog-head"><h2 id="cite-title">BibTeX citation</h2><button class="icon-button" id="dismiss" aria-label="Close citation"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
   <pre tabindex="0"></pre>
   <button id="copy">Copy BibTeX</button><span id="copy-status" role="status"></span>
 </dialog>
-{% include analytics.html %}
 </body>
 </html>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" width="1000" height="440" font-family="Arial, sans-serif">
+<title>Illustration of a robot learning another task and returning to an earlier one.</title>
+<g transform="translate(5 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#f0f5fb"/>
+<g transform="translate(76 75) scale(0.84)">
+<path d="M-38 38l-12 -54 52 -31 34 26" stroke="#263d53" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="26"/>
+<path d="M-38 38l-12 -54 52 -31 34 26" stroke="#e8a16c" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="19"/>
+<circle cx="-50" cy="-16" r="15" fill="#263d53"/>
+<circle cx="-50" cy="-16" r="11" fill="#fce7cc"/>
+<circle cx="-50" cy="-16" r="5" fill="#cb693b"/>
+<circle cx="2" cy="-47" r="15" fill="#263d53"/>
+<circle cx="2" cy="-47" r="11" fill="#fce7cc"/>
+<circle cx="2" cy="-47" r="5" fill="#cb693b"/>
+<circle cx="36" cy="-21" r="15" fill="#263d53"/>
+<circle cx="36" cy="-21" r="11" fill="#fce7cc"/>
+<circle cx="36" cy="-21" r="5" fill="#cb693b"/>
+<path d="M36 -8V1m-10 20-6-12 10-8h13l10 8-6 12" stroke="#263d53" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+<rect x="-67" y="32" width="57" height="17" rx="5" fill="#34485b"/>
+</g>
+<g transform="translate(104 117) scale(0.65)">
+<path d="M15 -10 C48 -17 44 17 16 12" stroke="#30475a" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/>
+<path d="M-23 -22H23V16Q23 28 9 28H-9Q-23 28 -23 16Z" stroke="#30475a" fill="#6bb5ca" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M-14 -13v20" stroke="white" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+</g>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">Initial task</text>
+<g transform="translate(146 84) scale(0.68)">
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0h34m-9 -8 9 8-9 8" stroke="#3d526b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(178 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#fdf2e7"/>
+<g transform="translate(76 75) scale(0.84)">
+<path d="M-38 38l-12 -54 52 -31 34 26" stroke="#263d53" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="26"/>
+<path d="M-38 38l-12 -54 52 -31 34 26" stroke="#e8a16c" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="19"/>
+<circle cx="-50" cy="-16" r="15" fill="#263d53"/>
+<circle cx="-50" cy="-16" r="11" fill="#fce7cc"/>
+<circle cx="-50" cy="-16" r="5" fill="#cb693b"/>
+<circle cx="2" cy="-47" r="15" fill="#263d53"/>
+<circle cx="2" cy="-47" r="11" fill="#fce7cc"/>
+<circle cx="2" cy="-47" r="5" fill="#cb693b"/>
+<circle cx="36" cy="-21" r="15" fill="#263d53"/>
+<circle cx="36" cy="-21" r="11" fill="#fce7cc"/>
+<circle cx="36" cy="-21" r="5" fill="#cb693b"/>
+<path d="M36 -8V1m-10 20-6-12 10-8h13l10 8-6 12" stroke="#263d53" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+<rect x="-67" y="32" width="57" height="17" rx="5" fill="#34485b"/>
+</g>
+<rect x="90" y="102" width="32" height="32" rx="6" fill="#dd794a"/>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">New task</text>
+<g transform="translate(146 84) scale(0.68)">
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0h34m-9 -8 9 8-9 8" stroke="#3d526b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(351 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#eaf5f0"/>
+<g transform="translate(61 95) scale(1.23)">
+<path d="M15 -10 C48 -17 44 17 16 12" stroke="#30475a" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/>
+<path d="M-23 -22H23V16Q23 28 9 28H-9Q-23 28 -23 16Z" stroke="#30475a" fill="#6bb5ca" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M-14 -13v20" stroke="white" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+</g>
+<text x="103" y="61" text-anchor="middle" font-size="42" font-weight="600" fill="#326754">?</text>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">Revisit</text>
+</g>
+</svg>

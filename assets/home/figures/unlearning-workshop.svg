@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" width="1000" height="440" font-family="Arial, sans-serif">
+<title>Concept illustration of sequential removal requests and retained concepts.</title>
+<g transform="translate(5 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#f0f5fb"/>
+<circle cx="71" cy="40" r="17" fill="#447fba"/>
+<rect x="54" y="66" width="34" height="34" rx="4" fill="#d58052"/>
+<path d="M71 106L91 140H51Z" stroke="none" fill="#488864" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">Original</text>
+<g transform="translate(146 84) scale(0.68)">
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0h34m-9 -8 9 8-9 8" stroke="#3d526b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(178 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#fdf2e7"/>
+<g transform="translate(0 0) scale(1)">
+<path d="M58 28L84 53M58 53L84 28" stroke="#bfafa3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+</g>
+<rect x="54" y="66" width="34" height="34" rx="4" fill="#d58052"/>
+<path d="M71 106L91 140H51Z" stroke="none" fill="#488864" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">Erase circle</text>
+<g transform="translate(146 84) scale(0.68)">
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0h34m-9 -8 9 8-9 8" stroke="#3d526b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(351 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#eaf5f0"/>
+<g transform="translate(0 0) scale(1)">
+<path d="M58 28L84 53M58 53L84 28" stroke="#bfafa3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+</g>
+<g transform="translate(0 42) scale(1)">
+<path d="M58 28L84 53M58 53L84 28" stroke="#bfafa3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+</g>
+<path d="M71 106L91 140H51Z" stroke="none" fill="#488864" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">Erase square</text>
+</g>
+</svg>

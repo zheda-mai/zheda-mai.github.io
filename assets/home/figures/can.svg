@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" width="1000" height="440" font-family="Arial, sans-serif">
+<title>Illustration of changes across seasons at a wildlife camera site.</title>
+<g transform="translate(5 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#f0f5fb"/>
+<g transform="translate(28 105) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#428668" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<g transform="translate(69 92) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#428668" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<g transform="translate(106 105) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#428668" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<rect x="50" y="88" width="38" height="38" rx="5" fill="#384c56"/>
+<circle cx="69" cy="107" r="12" fill="#d7e5ec"/>
+<circle cx="69" cy="107" r="8" fill="#1e374b"/>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">Summer</text>
+<g transform="translate(146 84) scale(0.68)">
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0h34m-9 -8 9 8-9 8" stroke="#3d526b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(178 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#fdf2e7"/>
+<g transform="translate(28 105) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#c07636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<g transform="translate(69 92) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#c07636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<g transform="translate(106 105) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#c07636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<rect x="50" y="88" width="38" height="38" rx="5" fill="#384c56"/>
+<circle cx="69" cy="107" r="12" fill="#d7e5ec"/>
+<circle cx="69" cy="107" r="8" fill="#1e374b"/>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">Autumn</text>
+<g transform="translate(146 84) scale(0.68)">
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0h34m-9 -8 9 8-9 8" stroke="#3d526b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(351 10) scale(1)">
+<rect x="0" y="0" width="142" height="193" rx="12" fill="#eaf5f0"/>
+<g transform="translate(28 105) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#97acbc" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<g transform="translate(69 92) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#97acbc" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<g transform="translate(106 105) scale(0.8)">
+<path d="M0 40V-20" stroke="#78533b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+<path d="M0 -76L-30 -20H-17L-37 11H37L17 -20H30Z" stroke="none" fill="#97acbc" stroke-linejoin="round" stroke-linecap="round" stroke-width="0"/>
+</g>
+<rect x="50" y="88" width="38" height="38" rx="5" fill="#384c56"/>
+<circle cx="69" cy="107" r="12" fill="#d7e5ec"/>
+<circle cx="69" cy="107" r="8" fill="#1e374b"/>
+<text x="71" y="173" text-anchor="middle" font-size="16" font-weight="600" fill="#223c56">Winter</text>
+</g>
+</svg>
