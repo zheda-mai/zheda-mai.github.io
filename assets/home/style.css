@@ -70,6 +70,9 @@ nav a[aria-current]::after {content:'';position:absolute;bottom:-1px;height:2px;
 .intro strong {font-weight:620}
 .intro p a {font-weight:510;text-decoration:underline;text-underline-offset:3px}
 .intro p a strong {color:inherit}
+.internships a {display:inline-flex;align-items:baseline;gap:.27em}
+.internships img {display:inline-block;width:1.15em;height:1.15em;object-fit:contain;align-self:center;border-radius:.15em}
+.internships .lab126-logo {width:3.5em;background:white}
 .market {
   display:flex;
   align-items:flex-start;
@@ -419,6 +422,34 @@ pre {font: .92rem/1.55 ui-monospace,monospace;background:var(--subtle);white-spa
 #copy-status {margin-left:1rem;font-size:.9rem}
 
 /* Academic record */
+.mentee-list {list-style:none;padding:0;margin:.65rem 0 0}
+.mentee-list li {display:grid;grid-template-columns:3.25rem minmax(0,1fr) minmax(12rem,20rem);align-items:center;gap:.9rem;padding:.9rem 0}
+.mentee-list li+li {border-top:1px solid var(--rule)}
+.mentee-avatar {display:block;width:3.25rem;height:3.25rem;border-radius:50%;object-fit:cover;object-position:center 30%}
+.mentee-initials {display:grid;place-items:center;background:var(--subtle);color:var(--muted);font-size:.95rem;font-weight:600}
+.mentee-list h3 {font-size:1rem;font-weight:620;line-height:1.4}
+.mentee-list h3 a {text-decoration:underline;text-underline-offset:3px}
+.mentee-list h3 a span {font-size:.8em}
+.mentee-list p {font-size:.875rem;line-height:1.5;color:var(--muted);margin-top:.16rem}
+.mentee-now {text-align:right}
+.mentee-now>span {display:block;font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.1rem}
+.experience-list {margin-top:.65rem}
+.experience-list article {display:grid;grid-template-columns:4.25rem minmax(0,1fr);gap:1.1rem;align-items:center;padding:1.15rem 0}
+.experience-list article+article {border-top:1px solid var(--rule)}
+.experience-logo {display:flex;align-items:center;justify-content:center;min-height:3.8rem;padding:.35rem;border-radius:.45rem;background:white}
+.experience-logo img {width:100%;height:3.25rem;max-width:100%;max-height:3.25rem;object-fit:contain}
+.experience-heading {display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1rem}
+.experience-heading h3 {font-size:1.035rem;line-height:1.4;font-weight:650}
+.experience-heading h3 a {color:var(--ink)}
+.experience-heading h3 a:hover {color:var(--blue)}
+.experience-heading>span {font-size:.875rem;color:var(--muted);white-space:nowrap}
+.experience-list p {font-size:.94rem;color:var(--muted);line-height:1.6;margin-top:.24rem}
+.experience-list .mentors {font-size:.875rem;margin-top:.25rem}
+.experience-list p a {text-decoration:underline;text-underline-offset:3px}
+#honors-title {display:flex;align-items:center;gap:.55rem}
+.honors-icon {width:1.45rem;height:1.45rem;flex:none;color:#a66b12}
+.record.honors-record {grid-template-columns:1fr;gap:1rem;margin-top:1.25rem}
+.record.honors-record article+article {margin-top:0}
 .record {display:grid;grid-template-columns:23% 1fr;gap:2.2rem 2rem;margin-top:1.8rem}
 .record h3 {font-weight:615}
 .record article {display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:baseline;gap:.15rem 1rem}
@@ -449,6 +480,8 @@ footer a:last-child {margin-left:auto}
   .contacts a:last-child:before {display:none}
 }
 @media (max-width:55rem) {
+  nav {gap:.85rem}
+  nav a {font-size:.875rem}
   #about {grid-template-columns:26% 1fr;gap:4%;padding-block:2.8rem}
   .intro {font-size:1rem;line-height:1.55}
   .intro h1 {font-size:2.35rem}
@@ -460,6 +493,13 @@ footer a:last-child {margin-left:auto}
   .publication {gap:1.3rem}
 }
 @media (max-width:45rem) {
+  .mentee-list li {grid-template-columns:2.85rem minmax(0,1fr);gap:.2rem .75rem;padding:.85rem 0}
+  .mentee-avatar {width:2.85rem;height:2.85rem;grid-row:1/3}
+  .mentee-list .mentee-now {grid-column:2;text-align:left;font-size:.82rem;margin-top:0}
+  .mentee-now>span {display:inline;font-size:inherit;letter-spacing:0;text-transform:none;margin-right:.3rem}
+  .experience-list article {grid-template-columns:3.1rem minmax(0,1fr);gap:.8rem;padding:1rem 0}
+  .experience-logo {min-height:3rem;padding:.25rem}
+  .experience-logo img {max-height:2.6rem}
   :root {--header:3.65rem}
   .wrap {width:89.5%}
   .brand img {width:2.45rem}

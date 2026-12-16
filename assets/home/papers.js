@@ -748,7 +748,7 @@ const papers = [
 ];
 
 for (const p of papers) {
-  p.selected = !['forgetting', 'continual-vla', 'industrynav'].includes(p.id) &&
+  p.selected = !['forgetting', 'continual-vla', 'industrynav', 'driving'].includes(p.id) &&
     (p.authors.startsWith('Zheda Mai') || p.authors.includes('Zheda Mai*') ||
     Boolean(p.corresponding) || p.tags.includes('robotics'));
 }
