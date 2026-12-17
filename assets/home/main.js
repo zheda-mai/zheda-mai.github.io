@@ -136,7 +136,14 @@ const input = $('#query');
 const escapeHTML = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const venue = p => p.venue + (p.type === 'Workshop' ? ' Workshop' : '');
 const link = (url,body) => '<a href="' + escapeHTML(url) + '" target="_blank" rel="noopener">' + body + '</a>';
-const authorLine = p => escapeHTML(p.authors).replace('Zheda Mai','<strong>Zheda Mai</strong>');
+const authorLine = p => p.authors.split(', ').map(author => {
+  const name = author.replace(/[*†‡]/g,'').trim();
+  const profile = authorProfiles[name];
+  const label = name === 'Zheda Mai' ? '<strong>'+escapeHTML(author)+'</strong>' : escapeHTML(author);
+  if (!profile) return label;
+  return '<a href="'+escapeHTML(profile.url)+'" target="_blank" rel="noopener" title="'+
+    escapeHTML(name+' · '+profile.kind)+'">'+label+'</a>';
+}).join(', ');
 const venueOrder = [
   ['Main conferences',['NeurIPS','CVPR','ICLR','ECCV','AAAI','NAACL','ICASSP']],
   ['Journals',['TMLR','AIJ','Neurocomputing','JVCIR']],

@@ -1,4 +1,4 @@
-@font-face{font-family:Inter;src:url("inter.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url("assets/inter.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
 :root {
   --ink:#142138;
   --body:#283548;
@@ -53,7 +53,7 @@ header {position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1p
 .brand {margin-right:auto}
 .brand img {width:2.8rem}
 [data-theme=dark] .brand img{filter:brightness(0) invert(1)}
-nav {gap:clamp(1.1rem,3vw,2.3rem);height:100%}
+nav {gap:clamp(.65rem,1.35vw,1.2rem);height:100%}
 nav a {display:flex;align-items:center;position:relative;height:100%;color:var(--body);font-weight:500;font-size:.955rem;letter-spacing:-.012em}
 nav a:hover, nav a[aria-current] {color:var(--blue);text-decoration:none}
 nav a[aria-current]::after {content:'';position:absolute;bottom:-1px;height:2px;width:100%;background:var(--blue)}
@@ -402,6 +402,8 @@ main section+section:not(#research) {margin-top:3.6rem}
 .publication h4 a:hover {color:var(--blue)}
 .publication .authors {font-size:.875rem;line-height:1.55;letter-spacing:-.005em;color:var(--muted);margin-top:.34rem}
 .authors strong {font-weight:650;white-space:nowrap}
+.authors a {color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}
+.authors a:hover {color:var(--blue);text-decoration-color:currentColor}
 .summary {margin-top:.38rem;font-size:.91rem;line-height:1.5}
 .pub-links {gap:.85rem;flex-wrap:wrap;margin-top:.6rem;font-size:.9rem;font-weight:530;row-gap:.23rem}
 .pub-links .icon {width:1rem;height:1rem}
@@ -482,6 +484,11 @@ footer a:last-child {margin-left:auto}
 @media (max-width:55rem) {
   nav {gap:.85rem}
   nav a {font-size:.875rem}
+  #menu-toggle {display:grid}
+  nav {display:none;position:absolute;top:100%;left:0;right:0;height:auto;flex-direction:column;align-items:stretch;gap:0;padding:.7rem 5.25% 1.12rem;background:var(--paper);border-block:1px solid var(--rule);box-shadow:0 1rem 1.4rem #1a315511}
+  nav.open {display:flex}
+  nav a {padding:.65rem 0;height:auto}
+  nav a[aria-current]::after {display:none}
   #about {grid-template-columns:26% 1fr;gap:4%;padding-block:2.8rem}
   .intro {font-size:1rem;line-height:1.55}
   .intro h1 {font-size:2.35rem}

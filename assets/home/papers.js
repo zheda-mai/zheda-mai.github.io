@@ -147,6 +147,7 @@ const papers = [
     "type": "Preprint",
     "topic": "diagnosis",
     "alias": "WOVE",
+    "project": "https://corl0s.github.io/wove-benchmark/",
     "tags": [
       "robotics",
       "composition",
